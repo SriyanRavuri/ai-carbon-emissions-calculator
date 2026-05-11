@@ -1,0 +1,4 @@
+pandas>=2.0
+matplotlib>=3.7
+codecarbon>=2.3
+pytest>=7.4

@@ -1,0 +1,7 @@
+[
+  "tests/test_calculator.py::test_compare_returns_all_scenarios",
+  "tests/test_calculator.py::test_estimate_basic",
+  "tests/test_calculator.py::test_region_dominates",
+  "tests/test_calculator.py::test_unknown_hardware_raises",
+  "tests/test_calculator.py::test_unknown_scenario_raises"
+]
